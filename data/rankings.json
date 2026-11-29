@@ -1,6 +1,6 @@
 {
   "meta": {
-    "genereLe": "2026-11-28T14:00:23.982Z",
+    "genereLe": "2026-11-29T14:03:14.639Z",
     "nbArtistes": 13,
     "sources": [
       "Deezer"
@@ -28,7 +28,7 @@
       "rang": 3,
       "nom": "Naïka",
       "genre": "Pop / R&B",
-      "titre": "Back To Me",
+      "titre": "ONE TRACK MIND",
       "score": 43.6,
       "photo": "https://cdn-images.dzcdn.net/images/artist/cf687a228a7f86bf47aac95d40a34d23/250x250-000000-80-0-0.jpg"
     },
@@ -44,7 +44,7 @@
       "rang": 5,
       "nom": "Rutshelle Guillaume",
       "genre": "Konpa",
-      "titre": "Adikte",
+      "titre": "PARDON MAMAN",
       "score": 27.8,
       "photo": "https://cdn-images.dzcdn.net/images/artist/e6745af7f24bb376d7b56fc7d902fea4/250x250-000000-80-0-0.jpg"
     },
@@ -92,7 +92,7 @@
       "rang": 11,
       "nom": "Darline Desca",
       "genre": "Pop",
-      "titre": "M RENMEN W",
+      "titre": "Drive",
       "score": 9.4,
       "photo": "https://cdn-images.dzcdn.net/images/artist/4c0d090bd2e7fed379ec433ae02e822c/250x250-000000-80-0-0.jpg"
     }
