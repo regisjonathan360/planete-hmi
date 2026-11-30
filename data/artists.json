@@ -1,6 +1,6 @@
 {
   "meta": {
-    "genereLe": "2026-11-29T14:03:14.639Z",
+    "genereLe": "2026-11-30T16:44:34.549Z",
     "nbArtistes": 13,
     "sources": [
       "Deezer"
@@ -14,7 +14,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/05ed215a0a3d0166f8266a474cfdc081/250x250-000000-80-0-0.jpg",
       "topTitre": "Spécial (feat. Rutshelle)",
       "metriques": {
-        "deezerFans": 9132,
+        "deezerFans": 9134,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -33,7 +33,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/3b19d72f5575c99e6cbbf45a236ddfeb/250x250-000000-80-0-0.jpg",
       "topTitre": "I don't know",
       "metriques": {
-        "deezerFans": 511279,
+        "deezerFans": 511374,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -49,10 +49,10 @@
     {
       "nom": "Mikaben",
       "genre": "Konpa",
-      "photo": "https://cdn-images.dzcdn.net/images/artist/953afaf417b34586573aee871ef36c01/250x250-000000-80-0-0.jpg",
+      "photo": "https://cdn-images.dzcdn.net/images/artist/0b7ae99a65b1a9451c07aee6fe81a582/250x250-000000-80-0-0.jpg",
       "topTitre": "Ou Pati",
       "metriques": {
-        "deezerFans": 8014,
+        "deezerFans": 8015,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -69,9 +69,9 @@
       "nom": "Rutshelle Guillaume",
       "genre": "Konpa",
       "photo": "https://cdn-images.dzcdn.net/images/artist/e6745af7f24bb376d7b56fc7d902fea4/250x250-000000-80-0-0.jpg",
-      "topTitre": "PARDON MAMAN",
+      "topTitre": "Tolere w",
       "metriques": {
-        "deezerFans": 10699,
+        "deezerFans": 10701,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -90,7 +90,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/cf687a228a7f86bf47aac95d40a34d23/250x250-000000-80-0-0.jpg",
       "topTitre": "ONE TRACK MIND",
       "metriques": {
-        "deezerFans": 41051,
+        "deezerFans": 41109,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -107,7 +107,7 @@
       "nom": "Wanito",
       "genre": "Konpa",
       "photo": "https://cdn-images.dzcdn.net/images/artist/0b54b16aee8cb81f86b3f98704ee59b4/250x250-000000-80-0-0.jpg",
-      "topTitre": "Do Re Mi",
+      "topTitre": "Biyografi Mwen",
       "metriques": {
         "deezerFans": 6823,
         "spotifyFollowers": null,
@@ -147,7 +147,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/c2d90b7a59a05f65a8bb25db678c14b5/250x250-000000-80-0-0.jpg",
       "topTitre": "Koupab",
       "metriques": {
-        "deezerFans": 5022,
+        "deezerFans": 5024,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -158,15 +158,15 @@
         "spotify": null,
         "youtube": null
       },
-      "scoreHMI": 18.9
+      "scoreHMI": 19
     },
     {
       "nom": "Belo",
       "genre": "Reggae",
       "photo": "https://cdn-images.dzcdn.net/images/artist/9380889d24f24039372441fd3d97c4d9/250x250-000000-80-0-0.jpg",
-      "topTitre": "Ainda Gosto de Você / Já Era",
+      "topTitre": "O Som do Povo Ninguém Silencia (Tema de Final de Ano Transcontinental)",
       "metriques": {
-        "deezerFans": 534804,
+        "deezerFans": 534834,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -240,9 +240,9 @@
       "nom": "Kevinna",
       "genre": "Pop",
       "photo": "https://cdn-images.dzcdn.net/images/artist/e552cd3638931fe0ea87ab87c8fa68a7/250x250-000000-80-0-0.jpg",
-      "topTitre": "Pocos Años Mil Errores",
+      "topTitre": "Mamoncita",
       "metriques": {
-        "deezerFans": 15909,
+        "deezerFans": 15913,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
