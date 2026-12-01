@@ -1,6 +1,6 @@
 {
   "meta": {
-    "genereLe": "2026-11-30T16:44:34.549Z",
+    "genereLe": "2026-12-01T23:39:35.347Z",
     "nbArtistes": 13,
     "sources": [
       "Deezer"
@@ -29,16 +29,16 @@
       "nom": "Naïka",
       "genre": "Pop / R&B",
       "titre": "ONE TRACK MIND",
-      "score": 43.6,
+      "score": 43.7,
       "photo": "https://cdn-images.dzcdn.net/images/artist/cf687a228a7f86bf47aac95d40a34d23/250x250-000000-80-0-0.jpg"
     },
     {
       "rang": 4,
       "nom": "Kevinna",
       "genre": "Pop",
-      "titre": "Mamoncita",
-      "score": 32.5,
-      "photo": "https://cdn-images.dzcdn.net/images/artist/e552cd3638931fe0ea87ab87c8fa68a7/250x250-000000-80-0-0.jpg"
+      "titre": "Peach",
+      "score": 32.9,
+      "photo": "https://cdn-images.dzcdn.net/images/artist/1fb6b3b5a793f4648d3734214bc0bacd/250x250-000000-80-0-0.jpg"
     },
     {
       "rang": 5,
@@ -52,7 +52,7 @@
       "rang": 6,
       "nom": "Roody Roodboy",
       "genre": "Konpa",
-      "titre": "Spécial (feat. Rutshelle)",
+      "titre": "Ou Pa Gen Parèy",
       "score": 26,
       "photo": "https://cdn-images.dzcdn.net/images/artist/05ed215a0a3d0166f8266a474cfdc081/250x250-000000-80-0-0.jpg"
     },
@@ -60,9 +60,9 @@
       "rang": 7,
       "nom": "Mikaben",
       "genre": "Konpa",
-      "titre": "Ou Pati",
+      "titre": "Ayo Girl (Haitian Konpa Remix)",
       "score": 24.4,
-      "photo": "https://cdn-images.dzcdn.net/images/artist/0b7ae99a65b1a9451c07aee6fe81a582/250x250-000000-80-0-0.jpg"
+      "photo": "https://cdn-images.dzcdn.net/images/artist/ea0c7e74dfd10c8748e433cd98eae2f1/250x250-000000-80-0-0.jpg"
     },
     {
       "rang": 8,
@@ -84,7 +84,7 @@
       "rang": 10,
       "nom": "Baky",
       "genre": "Rap kreyòl",
-      "titre": "Koupab",
+      "titre": "Yon Vagabon Chanje",
       "score": 19,
       "photo": "https://cdn-images.dzcdn.net/images/artist/c2d90b7a59a05f65a8bb25db678c14b5/250x250-000000-80-0-0.jpg"
     },
