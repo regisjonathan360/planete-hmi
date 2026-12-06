@@ -1,6 +1,6 @@
 {
   "meta": {
-    "genereLe": "2026-12-05T14:08:55.846Z",
+    "genereLe": "2026-12-06T14:17:07.823Z",
     "nbArtistes": 13,
     "sources": [
       "Deezer"
@@ -11,188 +11,188 @@
     {
       "nom": "Roody Roodboy",
       "genre": "Konpa",
-      "photo": "https://cdn-images.dzcdn.net/images/artist/6e206529f2826bfa067e85dbe567ffd7/250x250-000000-80-0-0.jpg",
-      "topTitre": "Karese'm La",
+      "photo": null,
+      "topTitre": null,
       "metriques": {
-        "deezerFans": 9145,
+        "deezerFans": null,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
         "youtubeVues": null
       },
       "liens": {
-        "deezer": "https://www.deezer.com/artist/6282628",
+        "deezer": null,
         "spotify": null,
         "youtube": null
       },
-      "scoreHMI": 26
+      "scoreHMI": 0
     },
     {
       "nom": "Joé Dwèt Filé",
       "genre": "Konpa",
-      "photo": "https://cdn-images.dzcdn.net/images/artist/3b19d72f5575c99e6cbbf45a236ddfeb/250x250-000000-80-0-0.jpg",
-      "topTitre": "Energy",
+      "photo": null,
+      "topTitre": null,
       "metriques": {
-        "deezerFans": 511924,
+        "deezerFans": null,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
         "youtubeVues": null
       },
       "liens": {
-        "deezer": "https://www.deezer.com/artist/9281246",
+        "deezer": null,
         "spotify": null,
         "youtube": null
       },
-      "scoreHMI": 73.2
+      "scoreHMI": 0
     },
     {
       "nom": "Mikaben",
       "genre": "Konpa",
-      "photo": "https://cdn-images.dzcdn.net/images/artist/ea0c7e74dfd10c8748e433cd98eae2f1/250x250-000000-80-0-0.jpg",
-      "topTitre": "Ayo Girl (Haitian Konpa Remix)",
+      "photo": null,
+      "topTitre": null,
       "metriques": {
-        "deezerFans": 8019,
+        "deezerFans": null,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
         "youtubeVues": null
       },
       "liens": {
-        "deezer": "https://www.deezer.com/artist/4551685",
+        "deezer": null,
         "spotify": null,
         "youtube": null
       },
-      "scoreHMI": 24.4
+      "scoreHMI": 0
     },
     {
       "nom": "Rutshelle Guillaume",
       "genre": "Konpa",
-      "photo": "https://cdn-images.dzcdn.net/images/artist/e6745af7f24bb376d7b56fc7d902fea4/250x250-000000-80-0-0.jpg",
-      "topTitre": "Rete La",
+      "photo": null,
+      "topTitre": null,
       "metriques": {
-        "deezerFans": 10716,
+        "deezerFans": null,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
         "youtubeVues": null
       },
       "liens": {
-        "deezer": "https://www.deezer.com/artist/6746413",
+        "deezer": null,
         "spotify": null,
         "youtube": null
       },
-      "scoreHMI": 27.8
+      "scoreHMI": 0
     },
     {
       "nom": "Naïka",
       "genre": "Pop / R&B",
-      "photo": "https://cdn-images.dzcdn.net/images/artist/cf687a228a7f86bf47aac95d40a34d23/250x250-000000-80-0-0.jpg",
-      "topTitre": "ONE TRACK MIND",
+      "photo": null,
+      "topTitre": null,
       "metriques": {
-        "deezerFans": 41431,
+        "deezerFans": null,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
         "youtubeVues": null
       },
       "liens": {
-        "deezer": "https://www.deezer.com/artist/5516666",
+        "deezer": null,
         "spotify": null,
         "youtube": null
       },
-      "scoreHMI": 43.7
+      "scoreHMI": 0
     },
     {
       "nom": "Wanito",
       "genre": "Konpa",
-      "photo": "https://cdn-images.dzcdn.net/images/artist/0b54b16aee8cb81f86b3f98704ee59b4/250x250-000000-80-0-0.jpg",
-      "topTitre": "Kisa'm Te Fèw Ki Mal",
+      "photo": null,
+      "topTitre": null,
       "metriques": {
-        "deezerFans": 6823,
+        "deezerFans": null,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
         "youtubeVues": null
       },
       "liens": {
-        "deezer": "https://www.deezer.com/artist/1517777",
+        "deezer": null,
         "spotify": null,
         "youtube": null
       },
-      "scoreHMI": 22.5
+      "scoreHMI": 0
     },
     {
       "nom": "Emeline Michel",
       "genre": "Racine",
-      "photo": "https://cdn-images.dzcdn.net/images/artist/fe0dd380c6e2306c3bb812aa20465411/250x250-000000-80-0-0.jpg",
-      "topTitre": "Mwen Bezwen",
+      "photo": null,
+      "topTitre": null,
       "metriques": {
-        "deezerFans": 6732,
+        "deezerFans": null,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
         "youtubeVues": null
       },
       "liens": {
-        "deezer": "https://www.deezer.com/artist/12605",
+        "deezer": null,
         "spotify": null,
         "youtube": null
       },
-      "scoreHMI": 22.4
+      "scoreHMI": 0
     },
     {
       "nom": "Baky",
       "genre": "Rap kreyòl",
-      "photo": "https://cdn-images.dzcdn.net/images/artist/c2d90b7a59a05f65a8bb25db678c14b5/250x250-000000-80-0-0.jpg",
-      "topTitre": "Si Yo Vle",
+      "photo": null,
+      "topTitre": null,
       "metriques": {
-        "deezerFans": 5029,
+        "deezerFans": null,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
         "youtubeVues": null
       },
       "liens": {
-        "deezer": "https://www.deezer.com/artist/6423222",
+        "deezer": null,
         "spotify": null,
         "youtube": null
       },
-      "scoreHMI": 19
+      "scoreHMI": 0
     },
     {
       "nom": "Belo",
       "genre": "Reggae",
-      "photo": "https://cdn-images.dzcdn.net/images/artist/9380889d24f24039372441fd3d97c4d9/250x250-000000-80-0-0.jpg",
-      "topTitre": "Sensível Demais",
+      "photo": null,
+      "topTitre": null,
       "metriques": {
-        "deezerFans": 534970,
+        "deezerFans": null,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
         "youtubeVues": null
       },
       "liens": {
-        "deezer": "https://www.deezer.com/artist/74478",
+        "deezer": null,
         "spotify": null,
         "youtube": null
       },
-      "scoreHMI": 73.8
+      "scoreHMI": 0
     },
     {
       "nom": "BIC",
       "genre": "Rap kreyòl",
-      "photo": "https://cdn-images.dzcdn.net/images/artist/84240697bd32e502dc2cf878636c76c5/250x250-000000-80-0-0.jpg",
+      "photo": null,
       "topTitre": null,
       "metriques": {
-        "deezerFans": 44,
+        "deezerFans": null,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
         "youtubeVues": null
       },
       "liens": {
-        "deezer": "https://www.deezer.com/artist/4727114",
+        "deezer": null,
         "spotify": null,
         "youtube": null
       },
@@ -201,17 +201,17 @@
     {
       "nom": "Vwadèzil",
       "genre": "Rabòday",
-      "photo": "https://cdn-images.dzcdn.net/images/artist/9ffa465479a45f27c8a8492c4fedcdec/250x250-000000-80-0-0.jpg",
-      "topTitre": "Yo Samble Moun",
+      "photo": null,
+      "topTitre": null,
       "metriques": {
-        "deezerFans": 183,
+        "deezerFans": null,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
         "youtubeVues": null
       },
       "liens": {
-        "deezer": "https://www.deezer.com/artist/1067257",
+        "deezer": null,
         "spotify": null,
         "youtube": null
       },
@@ -220,40 +220,40 @@
     {
       "nom": "Darline Desca",
       "genre": "Pop",
-      "photo": "https://cdn-images.dzcdn.net/images/artist/4c0d090bd2e7fed379ec433ae02e822c/250x250-000000-80-0-0.jpg",
-      "topTitre": "Drive",
+      "photo": null,
+      "topTitre": null,
       "metriques": {
-        "deezerFans": 2232,
+        "deezerFans": null,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
         "youtubeVues": null
       },
       "liens": {
-        "deezer": "https://www.deezer.com/artist/9375432",
+        "deezer": null,
         "spotify": null,
         "youtube": null
       },
-      "scoreHMI": 9.4
+      "scoreHMI": 0
     },
     {
       "nom": "Kevinna",
       "genre": "Pop",
-      "photo": "https://cdn-images.dzcdn.net/images/artist/1fb6b3b5a793f4648d3734214bc0bacd/250x250-000000-80-0-0.jpg",
-      "topTitre": "Peach",
+      "photo": null,
+      "topTitre": null,
       "metriques": {
-        "deezerFans": 16536,
+        "deezerFans": null,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
         "youtubeVues": null
       },
       "liens": {
-        "deezer": "https://www.deezer.com/artist/5925973",
+        "deezer": null,
         "spotify": null,
         "youtube": null
       },
-      "scoreHMI": 32.9
+      "scoreHMI": 0
     }
   ]
 }
