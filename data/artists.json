@@ -1,6 +1,6 @@
 {
   "meta": {
-    "genereLe": "2026-12-09T18:46:14.514Z",
+    "genereLe": "2026-12-10T20:43:47.356Z",
     "nbArtistes": 13,
     "sources": [
       "Deezer"
@@ -12,7 +12,7 @@
       "nom": "Roody Roodboy",
       "genre": "Konpa",
       "photo": "https://cdn-images.dzcdn.net/images/artist/6e206529f2826bfa067e85dbe567ffd7/250x250-000000-80-0-0.jpg",
-      "topTitre": "Karese'm La",
+      "topTitre": "Tranble",
       "metriques": {
         "deezerFans": 9149,
         "spotifyFollowers": null,
@@ -31,9 +31,9 @@
       "nom": "Joé Dwèt Filé",
       "genre": "Konpa",
       "photo": "https://cdn-images.dzcdn.net/images/artist/3b19d72f5575c99e6cbbf45a236ddfeb/250x250-000000-80-0-0.jpg",
-      "topTitre": "4 Kampé",
+      "topTitre": "Baddies",
       "metriques": {
-        "deezerFans": 512406,
+        "deezerFans": 512508,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -52,7 +52,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/ea0c7e74dfd10c8748e433cd98eae2f1/250x250-000000-80-0-0.jpg",
       "topTitre": "Fanm Sa a Move",
       "metriques": {
-        "deezerFans": 8021,
+        "deezerFans": 8022,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -71,7 +71,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/e6745af7f24bb376d7b56fc7d902fea4/250x250-000000-80-0-0.jpg",
       "topTitre": "Can't Get over you",
       "metriques": {
-        "deezerFans": 10726,
+        "deezerFans": 10728,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -90,7 +90,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/cf687a228a7f86bf47aac95d40a34d23/250x250-000000-80-0-0.jpg",
       "topTitre": "ONE TRACK MIND",
       "metriques": {
-        "deezerFans": 41652,
+        "deezerFans": 41716,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -109,7 +109,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/0b54b16aee8cb81f86b3f98704ee59b4/250x250-000000-80-0-0.jpg",
       "topTitre": "Kisa'm Te Fèw Ki Mal",
       "metriques": {
-        "deezerFans": 6824,
+        "deezerFans": 6825,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -126,7 +126,7 @@
       "nom": "Emeline Michel",
       "genre": "Racine",
       "photo": "https://cdn-images.dzcdn.net/images/artist/fe0dd380c6e2306c3bb812aa20465411/250x250-000000-80-0-0.jpg",
-      "topTitre": "Mwen Bezwen",
+      "topTitre": "Gade Papi",
       "metriques": {
         "deezerFans": 6733,
         "spotifyFollowers": null,
@@ -147,7 +147,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/c2d90b7a59a05f65a8bb25db678c14b5/250x250-000000-80-0-0.jpg",
       "topTitre": "Si Yo Vle",
       "metriques": {
-        "deezerFans": 5036,
+        "deezerFans": 5037,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -164,9 +164,9 @@
       "nom": "Belo",
       "genre": "Reggae",
       "photo": "https://cdn-images.dzcdn.net/images/artist/9380889d24f24039372441fd3d97c4d9/250x250-000000-80-0-0.jpg",
-      "topTitre": "Olhos Vermelhos / Adivinha / Ah Moleque",
+      "topTitre": "Ainda Gosto de Você / Já Era",
       "metriques": {
-        "deezerFans": 535084,
+        "deezerFans": 535106,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -242,7 +242,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/1fb6b3b5a793f4648d3734214bc0bacd/250x250-000000-80-0-0.jpg",
       "topTitre": "Peach",
       "metriques": {
-        "deezerFans": 16580,
+        "deezerFans": 16601,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
