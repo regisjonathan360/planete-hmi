@@ -1,6 +1,6 @@
 {
   "meta": {
-    "genereLe": "2026-12-12T20:32:59.610Z",
+    "genereLe": "2026-12-13T19:49:59.175Z",
     "nbArtistes": 13,
     "sources": [
       "Deezer"
@@ -12,7 +12,7 @@
       "rang": 1,
       "nom": "Belo",
       "genre": "Reggae",
-      "titre": "Melhor Amigo / Clichê / Perfume",
+      "titre": "Reinventar",
       "score": 73.8,
       "photo": "https://cdn-images.dzcdn.net/images/artist/9380889d24f24039372441fd3d97c4d9/250x250-000000-80-0-0.jpg"
     },
@@ -29,7 +29,7 @@
       "nom": "Naïka",
       "genre": "Pop / R&B",
       "titre": "ONE TRACK MIND",
-      "score": 43.8,
+      "score": 43.9,
       "photo": "https://cdn-images.dzcdn.net/images/artist/cf687a228a7f86bf47aac95d40a34d23/250x250-000000-80-0-0.jpg"
     },
     {
