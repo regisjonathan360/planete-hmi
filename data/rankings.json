@@ -1,6 +1,6 @@
 {
   "meta": {
-    "genereLe": "2026-12-13T19:49:59.175Z",
+    "genereLe": "2026-12-14T22:14:04.350Z",
     "nbArtistes": 13,
     "sources": [
       "Deezer"
@@ -36,15 +36,15 @@
       "rang": 4,
       "nom": "Kevinna",
       "genre": "Pop",
-      "titre": "Peach",
-      "score": 33,
-      "photo": "https://cdn-images.dzcdn.net/images/artist/1fb6b3b5a793f4648d3734214bc0bacd/250x250-000000-80-0-0.jpg"
+      "titre": "Mamoncita",
+      "score": 32.5,
+      "photo": "https://cdn-images.dzcdn.net/images/artist/e552cd3638931fe0ea87ab87c8fa68a7/250x250-000000-80-0-0.jpg"
     },
     {
       "rang": 5,
       "nom": "Rutshelle Guillaume",
       "genre": "Konpa",
-      "titre": "Kraze",
+      "titre": "Adikte",
       "score": 27.9,
       "photo": "https://cdn-images.dzcdn.net/images/artist/e6745af7f24bb376d7b56fc7d902fea4/250x250-000000-80-0-0.jpg"
     },
@@ -52,7 +52,7 @@
       "rang": 6,
       "nom": "Roody Roodboy",
       "genre": "Konpa",
-      "titre": "Tranble",
+      "titre": "KANPE DAN",
       "score": 26,
       "photo": "https://cdn-images.dzcdn.net/images/artist/6e206529f2826bfa067e85dbe567ffd7/250x250-000000-80-0-0.jpg"
     },
@@ -84,7 +84,7 @@
       "rang": 10,
       "nom": "Baky",
       "genre": "Rap kreyòl",
-      "titre": "Si Yo Vle",
+      "titre": "Kontra Anile",
       "score": 19,
       "photo": "https://cdn-images.dzcdn.net/images/artist/c2d90b7a59a05f65a8bb25db678c14b5/250x250-000000-80-0-0.jpg"
     },
