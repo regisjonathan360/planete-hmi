@@ -1,6 +1,6 @@
 {
   "meta": {
-    "genereLe": "2026-12-18T11:05:05.667Z",
+    "genereLe": "2026-12-19T10:36:01.210Z",
     "nbArtistes": 13,
     "sources": [
       "Deezer"
@@ -12,7 +12,7 @@
       "rang": 1,
       "nom": "Belo",
       "genre": "Reggae",
-      "titre": "O Som do Povo Ninguém Silencia (Tema de Final de Ano Transcontinental)",
+      "titre": "Pura Adrenalina",
       "score": 73.8,
       "photo": "https://cdn-images.dzcdn.net/images/artist/9380889d24f24039372441fd3d97c4d9/250x250-000000-80-0-0.jpg"
     },
@@ -54,7 +54,7 @@
       "genre": "Konpa",
       "titre": "Ou Pa Gen Parèy",
       "score": 26,
-      "photo": "https://cdn-images.dzcdn.net/images/artist/b3d456ae38e42c4127232f7e44cd6ea6/250x250-000000-80-0-0.jpg"
+      "photo": "https://cdn-images.dzcdn.net/images/artist/3f26140e1acb5831ac739b6efc4903f9/250x250-000000-80-0-0.jpg"
     },
     {
       "rang": 7,
@@ -84,7 +84,7 @@
       "rang": 10,
       "nom": "Baky",
       "genre": "Rap kreyòl",
-      "titre": "Kontra Anile",
+      "titre": "24/7",
       "score": 19,
       "photo": "https://cdn-images.dzcdn.net/images/artist/c2d90b7a59a05f65a8bb25db678c14b5/250x250-000000-80-0-0.jpg"
     },
