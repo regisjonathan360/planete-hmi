@@ -1,6 +1,6 @@
 {
   "meta": {
-    "genereLe": "2026-12-19T10:36:01.210Z",
+    "genereLe": "2026-12-20T10:41:31.022Z",
     "nbArtistes": 13,
     "sources": [
       "Deezer"
@@ -14,7 +14,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/3f26140e1acb5831ac739b6efc4903f9/250x250-000000-80-0-0.jpg",
       "topTitre": "Ou Pa Gen Parèy",
       "metriques": {
-        "deezerFans": 9167,
+        "deezerFans": 9171,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -33,7 +33,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/3b19d72f5575c99e6cbbf45a236ddfeb/250x250-000000-80-0-0.jpg",
       "topTitre": "4 Kampé",
       "metriques": {
-        "deezerFans": 513170,
+        "deezerFans": 513269,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -52,7 +52,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/ea0c7e74dfd10c8748e433cd98eae2f1/250x250-000000-80-0-0.jpg",
       "topTitre": "Ayo Girl (Haitian Konpa Remix)",
       "metriques": {
-        "deezerFans": 8033,
+        "deezerFans": 8034,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -69,9 +69,9 @@
       "nom": "Rutshelle Guillaume",
       "genre": "Konpa",
       "photo": "https://cdn-images.dzcdn.net/images/artist/e6745af7f24bb376d7b56fc7d902fea4/250x250-000000-80-0-0.jpg",
-      "topTitre": "Ou se yon melodi",
+      "topTitre": "Tolere w",
       "metriques": {
-        "deezerFans": 10745,
+        "deezerFans": 10746,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -90,7 +90,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/cf687a228a7f86bf47aac95d40a34d23/250x250-000000-80-0-0.jpg",
       "topTitre": "ONE TRACK MIND",
       "metriques": {
-        "deezerFans": 42129,
+        "deezerFans": 42176,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -107,9 +107,9 @@
       "nom": "Wanito",
       "genre": "Konpa",
       "photo": "https://cdn-images.dzcdn.net/images/artist/0b54b16aee8cb81f86b3f98704ee59b4/250x250-000000-80-0-0.jpg",
-      "topTitre": "Kisa'm Te Fèw Ki Mal",
+      "topTitre": "Biyografi Mwen",
       "metriques": {
-        "deezerFans": 6825,
+        "deezerFans": 6826,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -120,13 +120,13 @@
         "spotify": null,
         "youtube": null
       },
-      "scoreHMI": 22.5
+      "scoreHMI": 22.6
     },
     {
       "nom": "Emeline Michel",
       "genre": "Racine",
       "photo": "https://cdn-images.dzcdn.net/images/artist/fe0dd380c6e2306c3bb812aa20465411/250x250-000000-80-0-0.jpg",
-      "topTitre": "Beni-yo",
+      "topTitre": "A.k.i.ko.",
       "metriques": {
         "deezerFans": 6734,
         "spotifyFollowers": null,
@@ -166,7 +166,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/9380889d24f24039372441fd3d97c4d9/250x250-000000-80-0-0.jpg",
       "topTitre": "Pura Adrenalina",
       "metriques": {
-        "deezerFans": 535410,
+        "deezerFans": 535453,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -202,7 +202,7 @@
       "nom": "Vwadèzil",
       "genre": "Rabòday",
       "photo": "https://cdn-images.dzcdn.net/images/artist/9ffa465479a45f27c8a8492c4fedcdec/250x250-000000-80-0-0.jpg",
-      "topTitre": "Yo Samble Moun",
+      "topTitre": "Pa Gen Moun Ki Pa Fe (2007)",
       "metriques": {
         "deezerFans": 183,
         "spotifyFollowers": null,
@@ -239,21 +239,21 @@
     {
       "nom": "Kevinna",
       "genre": "Pop",
-      "photo": "https://cdn-images.dzcdn.net/images/artist/e552cd3638931fe0ea87ab87c8fa68a7/250x250-000000-80-0-0.jpg",
-      "topTitre": "Mamoncita",
+      "photo": "https://cdn-images.dzcdn.net/images/artist/1fb6b3b5a793f4648d3734214bc0bacd/250x250-000000-80-0-0.jpg",
+      "topTitre": "Peach",
       "metriques": {
-        "deezerFans": 15983,
+        "deezerFans": 16715,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
         "youtubeVues": null
       },
       "liens": {
-        "deezer": "https://www.deezer.com/artist/218766155",
+        "deezer": "https://www.deezer.com/artist/5925973",
         "spotify": null,
         "youtube": null
       },
-      "scoreHMI": 32.5
+      "scoreHMI": 33.1
     }
   ]
 }
