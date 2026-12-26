@@ -1,6 +1,6 @@
 {
   "meta": {
-    "genereLe": "2026-12-25T12:01:12.797Z",
+    "genereLe": "2026-12-26T11:32:36.933Z",
     "nbArtistes": 13,
     "sources": [
       "Deezer"
@@ -20,7 +20,7 @@
       "rang": 2,
       "nom": "Joé Dwèt Filé",
       "genre": "Konpa",
-      "titre": "4 Kampé II",
+      "titre": "4 Kampé",
       "score": 73.3,
       "photo": "https://cdn-images.dzcdn.net/images/artist/3b19d72f5575c99e6cbbf45a236ddfeb/250x250-000000-80-0-0.jpg"
     },
@@ -36,15 +36,15 @@
       "rang": 4,
       "nom": "Kevinna",
       "genre": "Pop",
-      "titre": "Cachondos Session #1 (feat. Sebastian Esquivel, Eugenio Esquivel, Tiagz & Los Esquivel)",
-      "score": 32.6,
-      "photo": "https://cdn-images.dzcdn.net/images/artist/e552cd3638931fe0ea87ab87c8fa68a7/250x250-000000-80-0-0.jpg"
+      "titre": "Doggy",
+      "score": 33.1,
+      "photo": "https://cdn-images.dzcdn.net/images/artist/1fb6b3b5a793f4648d3734214bc0bacd/250x250-000000-80-0-0.jpg"
     },
     {
       "rang": 5,
       "nom": "Rutshelle Guillaume",
       "genre": "Konpa",
-      "titre": "Adikte",
+      "titre": "Tolere w",
       "score": 27.9,
       "photo": "https://cdn-images.dzcdn.net/images/artist/e6745af7f24bb376d7b56fc7d902fea4/250x250-000000-80-0-0.jpg"
     },
@@ -52,15 +52,15 @@
       "rang": 6,
       "nom": "Roody Roodboy",
       "genre": "Konpa",
-      "titre": "Ou Mechan",
+      "titre": "Kenbe'l La",
       "score": 26,
-      "photo": "https://cdn-images.dzcdn.net/images/artist/05ed215a0a3d0166f8266a474cfdc081/250x250-000000-80-0-0.jpg"
+      "photo": "https://cdn-images.dzcdn.net/images/artist/6e206529f2826bfa067e85dbe567ffd7/250x250-000000-80-0-0.jpg"
     },
     {
       "rang": 7,
       "nom": "Mikaben",
       "genre": "Konpa",
-      "titre": "DLO THO",
+      "titre": "Kenbe M'",
       "score": 24.5,
       "photo": "https://cdn-images.dzcdn.net/images/artist/ea0c7e74dfd10c8748e433cd98eae2f1/250x250-000000-80-0-0.jpg"
     },
@@ -68,7 +68,7 @@
       "rang": 8,
       "nom": "Wanito",
       "genre": "Konpa",
-      "titre": "Biyografi Mwen",
+      "titre": "Kotew Te Ye",
       "score": 22.6,
       "photo": "https://cdn-images.dzcdn.net/images/artist/0b54b16aee8cb81f86b3f98704ee59b4/250x250-000000-80-0-0.jpg"
     },
@@ -76,7 +76,7 @@
       "rang": 9,
       "nom": "Emeline Michel",
       "genre": "Racine",
-      "titre": "Pran Men M",
+      "titre": "Flanm",
       "score": 22.4,
       "photo": "https://cdn-images.dzcdn.net/images/artist/fe0dd380c6e2306c3bb812aa20465411/250x250-000000-80-0-0.jpg"
     },
@@ -84,7 +84,7 @@
       "rang": 10,
       "nom": "Baky",
       "genre": "Rap kreyòl",
-      "titre": "24/7",
+      "titre": "Bay Vag",
       "score": 19,
       "photo": "https://cdn-images.dzcdn.net/images/artist/c2d90b7a59a05f65a8bb25db678c14b5/250x250-000000-80-0-0.jpg"
     },
@@ -92,7 +92,7 @@
       "rang": 11,
       "nom": "Darline Desca",
       "genre": "Pop",
-      "titre": "Drive",
+      "titre": "Manyen m la (feat. Kenny Haiti)",
       "score": 9.5,
       "photo": "https://cdn-images.dzcdn.net/images/artist/4c0d090bd2e7fed379ec433ae02e822c/250x250-000000-80-0-0.jpg"
     }
