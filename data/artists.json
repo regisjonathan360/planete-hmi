@@ -1,6 +1,6 @@
 {
   "meta": {
-    "genereLe": "2026-12-28T14:01:19.637Z",
+    "genereLe": "2026-12-29T13:25:25.925Z",
     "nbArtistes": 13,
     "sources": [
       "Deezer"
@@ -14,7 +14,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/93651c3022b00ec6434d285767e5645a/250x250-000000-80-0-0.jpg",
       "topTitre": "M'anvi Goute'w",
       "metriques": {
-        "deezerFans": 9177,
+        "deezerFans": 9179,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -31,9 +31,9 @@
       "nom": "Joé Dwèt Filé",
       "genre": "Konpa",
       "photo": "https://cdn-images.dzcdn.net/images/artist/3b19d72f5575c99e6cbbf45a236ddfeb/250x250-000000-80-0-0.jpg",
-      "topTitre": "4 Kampé",
+      "topTitre": "Rihanna",
       "metriques": {
-        "deezerFans": 513886,
+        "deezerFans": 513967,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -52,7 +52,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/cbffebb8039b49446b8aaadde84f15ac/250x250-000000-80-0-0.jpg",
       "topTitre": "Kenbe M'",
       "metriques": {
-        "deezerFans": 8044,
+        "deezerFans": 8045,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -71,7 +71,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/e6745af7f24bb376d7b56fc7d902fea4/250x250-000000-80-0-0.jpg",
       "topTitre": "Kè M Nan Men W (Extended Version)",
       "metriques": {
-        "deezerFans": 10770,
+        "deezerFans": 10774,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -90,7 +90,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/cf687a228a7f86bf47aac95d40a34d23/250x250-000000-80-0-0.jpg",
       "topTitre": "ONE TRACK MIND",
       "metriques": {
-        "deezerFans": 42565,
+        "deezerFans": 42619,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -101,7 +101,7 @@
         "spotify": null,
         "youtube": null
       },
-      "scoreHMI": 44
+      "scoreHMI": 44.1
     },
     {
       "nom": "Wanito",
@@ -128,7 +128,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/fe0dd380c6e2306c3bb812aa20465411/250x250-000000-80-0-0.jpg",
       "topTitre": "Beni-yo",
       "metriques": {
-        "deezerFans": 6737,
+        "deezerFans": 6739,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -147,7 +147,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/c2d90b7a59a05f65a8bb25db678c14b5/250x250-000000-80-0-0.jpg",
       "topTitre": "24/7",
       "metriques": {
-        "deezerFans": 5052,
+        "deezerFans": 5055,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -166,7 +166,7 @@
       "photo": "https://cdn-images.dzcdn.net/images/artist/9380889d24f24039372441fd3d97c4d9/250x250-000000-80-0-0.jpg",
       "topTitre": "Reinventar",
       "metriques": {
-        "deezerFans": 535761,
+        "deezerFans": 535792,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
@@ -239,21 +239,21 @@
     {
       "nom": "Kevinna",
       "genre": "Pop",
-      "photo": "https://cdn-images.dzcdn.net/images/artist/1fb6b3b5a793f4648d3734214bc0bacd/250x250-000000-80-0-0.jpg",
-      "topTitre": "Maroon",
+      "photo": "https://cdn-images.dzcdn.net/images/artist/e552cd3638931fe0ea87ab87c8fa68a7/250x250-000000-80-0-0.jpg",
+      "topTitre": "Exoticón (Van Cleef)",
       "metriques": {
-        "deezerFans": 16775,
+        "deezerFans": 16009,
         "spotifyFollowers": null,
         "spotifyPopularite": null,
         "youtubeAbonnes": null,
         "youtubeVues": null
       },
       "liens": {
-        "deezer": "https://www.deezer.com/artist/5925973",
+        "deezer": "https://www.deezer.com/artist/218766155",
         "spotify": null,
         "youtube": null
       },
-      "scoreHMI": 33.1
+      "scoreHMI": 32.6
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "genereLe": "2026-12-28T14:01:19.637Z",
+    "genereLe": "2026-12-29T13:25:25.925Z",
     "nbArtistes": 13,
     "sources": [
       "Deezer"
@@ -20,7 +20,7 @@
       "rang": 2,
       "nom": "Joé Dwèt Filé",
       "genre": "Konpa",
-      "titre": "4 Kampé",
+      "titre": "Rihanna",
       "score": 73.3,
       "photo": "https://cdn-images.dzcdn.net/images/artist/3b19d72f5575c99e6cbbf45a236ddfeb/250x250-000000-80-0-0.jpg"
     },
@@ -29,16 +29,16 @@
       "nom": "Naïka",
       "genre": "Pop / R&B",
       "titre": "ONE TRACK MIND",
-      "score": 44,
+      "score": 44.1,
       "photo": "https://cdn-images.dzcdn.net/images/artist/cf687a228a7f86bf47aac95d40a34d23/250x250-000000-80-0-0.jpg"
     },
     {
       "rang": 4,
       "nom": "Kevinna",
       "genre": "Pop",
-      "titre": "Maroon",
-      "score": 33.1,
-      "photo": "https://cdn-images.dzcdn.net/images/artist/1fb6b3b5a793f4648d3734214bc0bacd/250x250-000000-80-0-0.jpg"
+      "titre": "Exoticón (Van Cleef)",
+      "score": 32.6,
+      "photo": "https://cdn-images.dzcdn.net/images/artist/e552cd3638931fe0ea87ab87c8fa68a7/250x250-000000-80-0-0.jpg"
     },
     {
       "rang": 5,
