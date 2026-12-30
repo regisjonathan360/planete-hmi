@@ -1,6 +1,6 @@
 {
   "meta": {
-    "genereLe": "2026-12-29T13:25:25.925Z",
+    "genereLe": "2026-12-30T12:40:48.946Z",
     "nbArtistes": 13,
     "sources": [
       "Deezer"
@@ -36,15 +36,15 @@
       "rang": 4,
       "nom": "Kevinna",
       "genre": "Pop",
-      "titre": "Exoticón (Van Cleef)",
-      "score": 32.6,
-      "photo": "https://cdn-images.dzcdn.net/images/artist/e552cd3638931fe0ea87ab87c8fa68a7/250x250-000000-80-0-0.jpg"
+      "titre": "Maroon",
+      "score": 33.1,
+      "photo": "https://cdn-images.dzcdn.net/images/artist/1fb6b3b5a793f4648d3734214bc0bacd/250x250-000000-80-0-0.jpg"
     },
     {
       "rang": 5,
       "nom": "Rutshelle Guillaume",
       "genre": "Konpa",
-      "titre": "Kè M Nan Men W (Extended Version)",
+      "titre": "Safe",
       "score": 27.9,
       "photo": "https://cdn-images.dzcdn.net/images/artist/e6745af7f24bb376d7b56fc7d902fea4/250x250-000000-80-0-0.jpg"
     },
@@ -54,7 +54,7 @@
       "genre": "Konpa",
       "titre": "M'anvi Goute'w",
       "score": 26,
-      "photo": "https://cdn-images.dzcdn.net/images/artist/93651c3022b00ec6434d285767e5645a/250x250-000000-80-0-0.jpg"
+      "photo": "https://cdn-images.dzcdn.net/images/artist/72ae8a7ced6b91b04b095fa8e1ec754c/250x250-000000-80-0-0.jpg"
     },
     {
       "rang": 7,
